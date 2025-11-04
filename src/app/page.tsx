@@ -1,9 +1,5 @@
-const Home = () => {
-  return (
-    <div>
-      <h1 className="itms-center flex gap-2">Home</h1>
-    </div>
-  );
-};
+import { Button } from "@/components/ui/button";
 
-export default Home;
+export default function Home() {
+  return <Button>Click me</Button>;
+}
